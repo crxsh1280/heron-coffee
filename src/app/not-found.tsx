@@ -7,7 +7,7 @@ export default function NotFound() {
     <div className="relative flex min-h-full flex-1 flex-col overflow-hidden bg-mist text-ink">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-pine focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-mist"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-pine focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mist"
       >
         Skip to content
       </a>
@@ -29,14 +29,11 @@ export default function NotFound() {
         className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-6 pt-8 pb-16 sm:pt-12"
       >
         <div className="max-w-2xl">
-          <p className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3 py-1 text-xs font-medium text-muted-foreground">
-            <span
-              className="size-1.5 rounded-full bg-clementine"
-              aria-hidden="true"
-            />
-            Error 404
+          <p className="flex items-center gap-3 text-sm text-muted-foreground">
+            <span className="h-px w-7 bg-clementine" aria-hidden="true" />
+            Page not found
           </p>
-                      <h1 className="mt-5 text-balance font-display text-[clamp(2.25rem,9vw,4.5rem)] leading-[1.05] font-semibold tracking-[-0.035em] text-ink">
+          <h1 className="mt-5 text-balance font-display text-[clamp(2.5rem,9vw,4.75rem)] leading-[1.04] font-semibold tracking-[-0.035em] text-ink">
             Nothing brewing here.
           </h1>
           <p className="mt-5 max-w-xl text-pretty text-lg leading-relaxed text-ink/75">
